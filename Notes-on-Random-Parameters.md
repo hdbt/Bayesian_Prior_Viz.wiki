@@ -61,28 +61,28 @@
               `dnorm) `
 
 
-`n = Range`
-`normal_mu = Mean`
-`normal_sigma = Standard deviation`
-`uniform_a = Lower Bound`
-`uniform_b = Upper Bound`
-`lognormal_mu = Mean of log`
-`lognormal_sigma = Standard deviation of log`
-`exponential_rate = Rate parameter`
-`gamma_shape = Shape Parameter`
-`gamma_rate = Rate parameter`
-`t_mu = mode`
-`t_sigma = sigma parameter`
-`t_nu = degrees of freedom`
-`beta_a = Shape Parameter 1`
-`beta_b = Shape Parameter 2`
-`cauchy_location = location parameter`
-`cauchy_scale = scale parameter`
-`halfcauchy_location = location parameter`
-`halfcauchy_scale = scale parameter`
-`inversegamma_shape = shape parameter`
-`inversegamme_scale = scale parameter`
-`inversechisquared_df = degrees of freedom`
-`logitnormal_mu = mu parameter`
-`logitnormal_sigma = sigma parameter`
+* `n = Range`
+* `normal_mu = Mean`
+* `normal_sigma = Standard deviation`
+* `uniform_a = Lower Bound`
+* `uniform_b = Upper Bound`
+* `lognormal_mu = Mean of log`
+* `lognormal_sigma = Standard deviation of log`
+* `exponential_rate = Rate parameter`
+* `gamma_shape = Shape Parameter`
+* `gamma_rate = Rate parameter`
+* `t_mu = mode`
+* `t_sigma = sigma parameter`
+* `t_nu = degrees of freedom`
+* `beta_a = Shape Parameter 1`
+* `beta_b = Shape Parameter 2`
+* `cauchy_location = location parameter`
+* `cauchy_scale = scale parameter`
+* `halfcauchy_location = location parameter`
+* `halfcauchy_scale = scale parameter`
+* `inversegamma_shape = shape parameter`
+* `inversegamme_scale = scale parameter`
+* `inversechisquared_df = degrees of freedom`
+* `logitnormal_mu = mu parameter`
+* `logitnormal_sigma = sigma parameter`
 

@@ -74,3 +74,33 @@
 * `logitnormal_mu = mu parameter`
 * `logitnormal_sigma = sigma parameter`
 
+***
+
+## Strategy for updating semi-random parameters
+update input via JS on UI
+    tags$script("
+    Shiny.addCustomMessageHandler('rhm_click', function(value) {
+    //Shiny.setInputValue('dist', 'Normakl');
+    Shiny.setInputValue('n', value[0]);
+    Shiny.setInputValue('normal_mu', value[1]);
+    Shiny.setInputValue('normal_sigma', value[2]);
+    Shiny.setInputValue('uniform_a', value[3]);
+    Shiny.setInputValue('uniform_b', value[3]);
+    Shiny.setInputValue('lognormal_mu', value[3]);
+    Shiny.setInputValue('lognormal_sigma', value[3]);
+    Shiny.setInputValue('exponential_rate', value[3]);
+    Shiny.setInputValue('gamma_shape', value[3]);
+    Shiny.setInputValue('gamma_rate', value[3]);
+    Shiny.setInputValue('t_mu', value[3]);
+    Shiny.setInputValue('t_sigma', value[3]);
+    Shiny.setInputValue('t_nu', value[3]);
+    });
+    "),
+
+Input values are generated as a list feeded through the sessions Handler
+    observeEvent(input$dist, {
+       session$sendCustomMessage("rhm_click", list(100,2,4,8))
+       print(" observed!")
+    })
+distribution is set via a reactive `dist `obkject
+   

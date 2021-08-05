@@ -44,8 +44,10 @@
 
 
 
+***
 
 
+##  Parameter Variable Names
 
 * `n = Range`
 * `normal_mu = Mean`

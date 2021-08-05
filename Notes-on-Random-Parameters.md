@@ -107,5 +107,43 @@ Input values are generated as a list feeded through the sessions Handler
 
 distribution is set via a reactive `dist`object.
 
-
+    data <- reactive({
+      #rewrite to random process ----
+      
+      print(structure(input$n)) 
+      
+     dist<-#if(input$distType=='Continuous'){
+        dnorm
+       # switch(input$dist,
+       #        Normal = dnorm,
+       #        Uniform = dunif,
+       #        LogNormal = dlnorm,
+       #        Exponential = dexp,
+       #        Gamma=dgamma,
+       #        t = dst,
+       #        Beta=dbeta,
+       #        Cauchy=dcauchy,
+       #        HalfCauchy=dCustomHalfCauchy,
+       #        InverseGamma=dinvgamma,
+       #        InverseChiSquared=dCustomInverseChiSquared,
+       #        LogitNormal=dlogitnorm,
+       #        dnorm)
+     #}
+     #
+     #   else if (input$distType=='Discrete'){
+     #   switch(input$dist1,
+     #          Bernoulli=dbern,
+     #          BetaBinomial=dCustomBetaBinomial,
+     #          Binomial=dbinom,
+     #          DiscreteUniform=dunifdisc,
+     #          Poisson=dpois,
+     #          NegativeBinomial=dnbinom,
+     #          dbern)
+     # } else if (input$distType=='Multivariate'){
+     #   switch(input$dist2,
+     #          MultivariateNormal=dmvnorm,
+     #          MultivarateT=dmvt,
+     #          dmvnorm)
+     # }
+    })
    

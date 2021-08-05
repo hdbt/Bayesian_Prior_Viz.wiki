@@ -44,7 +44,7 @@
 
 
 
-`     dist<-if(input$distType=='Continuous'){`
+```     dist<-if(input$distType=='Continuous'){`
        `switch(input$dist,`
               `Normal = dnorm,`
               `Uniform = dunif,`
@@ -58,5 +58,5 @@
               `InverseGamma=dinvgamma,`
               `InverseChiSquared=dCustomInverseChiSquared,`
               `LogitNormal=dlogitnorm,`
-              `dnorm)`
-
+              `dnorm)'
+```     

@@ -44,19 +44,18 @@
 
 
 
-```     dist<-if(input$distType=='Continuous'){`
-       `switch(input$dist,`
-              `Normal = dnorm,`
-              `Uniform = dunif,`
-              `LogNormal = dlnorm,`
-              `Exponential = dexp,`
-              `Gamma=dgamma,`
-              `t = dst,`
-              `Beta=dbeta,`
-              `Cauchy=dcauchy,`
-              `HalfCauchy=dCustomHalfCauchy,`
-              `InverseGamma=dinvgamma,`
-              `InverseChiSquared=dCustomInverseChiSquared,`
+`   dist<-if(input$distType=='Continuous'){``
+       ``switch(input$dist,``
+              ``Normal = dnorm,``
+              ``Uniform = dunif,``
+              ``LogNormal = dlnorm,``
+              ``Exponential = dexp,``
+              ``Gamma=dgamma,``
+              ``t = dst,``
+              ``Beta=dbeta,``
+              ``Cauchy=dcauchy,``
+              ``HalfCauchy=dCustomHalfCauchy,``
+              ``InverseGamma=dinvgamma,``
+              ``InverseChiSquared=dCustomInverseChiSquared,``
               `LogitNormal=dlogitnorm,`
-              `dnorm)'
-```     
+              `dnorm) `

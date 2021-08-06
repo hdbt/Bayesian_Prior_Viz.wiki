@@ -16,10 +16,13 @@
 * Range: 10
 * location parameter: 0
 * scale parameter: 1
-### [Inverse-Chi-Squared](https://en.wikipedia.org/wiki/Inverse-chi-squared_distribution)
+### [Inverse-Gamma](https://en.wikipedia.org/wiki/Inverse-gamma_distribution)
 * Range: 10
 * shape Parameter: 2
 * scale Parameter: 1
+### [Inverse-Chi-Squared](https://en.wikipedia.org/wiki/Inverse-chi-squared_distribution)
+* Range: 10
+* df: 3
 ### [LogitNnormal](https://en.wikipedia.org/wiki/Logit-normal_distribution)
 * Range: 10
 * mu parameter: 1

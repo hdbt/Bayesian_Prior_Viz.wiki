@@ -10,8 +10,8 @@
 * Rate Parameter: 0.5 0.2
 ### [Gamma](https://de.wikipedia.org/wiki/Gammaverteilung)
 * Range: 10
-* Shape parameter: 1
-* Rate parameter: 0.5
+* Shape parameter: 1   2
+* Rate parameter:  0.5 2
 ### [HalfCauchy](https://stats.stackexchange.com/questions/237847/what-are-the-properties-of-a-half-cauchy-distribution)
 * Range: 10
 * location parameter: 0
@@ -26,11 +26,11 @@
 ### [LogitNnormal](https://en.wikipedia.org/wiki/Logit-normal_distribution)
 * Range: 10
 * mu parameter: 1
-* SD: 1
+* SD: 1 3 2 0.5
 ### [LogNormal](https://de.wikipedia.org/wiki/Logarithmische_Normalverteilung)
 * Range: 10
 * Mean of log: 0
-* SD of log: 1
+* SD of log: 1 0.1 10
 ### [Normal](https://de.wikipedia.org/wiki/Normalverteilung)
 * Range: 10
 * Mean: 0

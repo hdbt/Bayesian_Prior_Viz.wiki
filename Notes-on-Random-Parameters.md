@@ -1,13 +1,13 @@
 ### [beta](https://de.wikipedia.org/wiki/Beta-Verteilung)
-* shape parameter 1: 0.5
-* shape parameter 2: 0.5
+* shape parameter 1: 0.5 5 1 2 2
+* shape parameter 2: 0.5 1 3 2 5
 ### [Cauchy](https://de.wikipedia.org/wiki/Cauchy-Verteilung)
 * Range: 10
 * location Parameter: 0
 * scale Parameter: 1
 ### [Exponential](https://de.wikipedia.org/wiki/Exponentialverteilung)
 * Range: 10
-* Rate Parameter: 0.5
+* Rate Parameter: 0.5 0.2
 ### [Gamma](https://de.wikipedia.org/wiki/Gammaverteilung)
 * Range: 10
 * Shape parameter: 1

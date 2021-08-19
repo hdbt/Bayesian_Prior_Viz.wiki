@@ -15,3 +15,6 @@ transparancy is a big problem for preprocessing the data i numpy! Results are bl
 
 ### remove transparancy of images recursively (through all folders)
 `find . -name "*.png" -print0 | xargs -0 mogrify -alpha flatten`
+
+### github 
+[Github Authentification Token Usage](https://stackoverflow.com/questions/68775869/support-for-password-authentication-was-removed-please-use-a-personal-access-to)
